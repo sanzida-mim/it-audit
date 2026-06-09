@@ -1,0 +1,6 @@
+hostname,serial_number,os_version,cpu_model,ram_gb,total_disk_gb,free_disk_gb,free_disk_percent,needs_attention,notes
+desktop-01,ABC123456,Ubuntu 22.04,Intel Core i7-10700,16,512,120,23,NO,OK
+laptop-02,XYZ789012,Ubuntu 20.04,Intel Core i5-9300H,8,256,15,6,YES,Free disk under 20%
+server-03,DEF345678,Ubuntu 18.04,AMD Ryzen 5 3600,32,1024,850,83,YES,OS older than Ubuntu 20.04
+workstation-04,GHI901234,Ubuntu 24.04,Intel Core i9-12900,64,2048,1500,73,NO,OK
+sam,To be filled by O.E.M,Ubuntu 24.04.4 LTS,Intel(R) Core(TM) i5-6500 CPU @ 3.20GHz,7.57,153.9,84,43,NO,"System Healthy (43% free, OS 24.04)"
